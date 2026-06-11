@@ -1,0 +1,23 @@
+order_id,step_order,step_name,step_status,before_value,after_value,explanation
+ORD10001,1,Order placed,pass,,10 Jun 08:10,Order entered the allocation pipeline.
+ORD10001,2,Inventory scan,warn,3 warehouses,2 candidates,Mumbai inventory available but later failed MDM serviceability.
+ORD10001,3,Warehouse priority,warn,Mumbai top priority,Bengaluru selected,Higher-priority Mumbai rejected due to serviceability.
+ORD10001,4,Courier cutoff,fail,16:00 cutoff missed,18:00 pickup used,Selected WH used later pickup and pushed promise.
+ORD10001,5,Final EDD,fail,11 Jun,12 Jun,Current EDD became worse than shadow.
+ORD10002,1,Order placed,pass,,10 Jun 09:25,Order entered the allocation pipeline.
+ORD10002,2,Inventory scan,pass,2 warehouses,2 candidates,Inventory was available in selected and fallback warehouse.
+ORD10002,3,Warehouse priority,pass,Mumbai top priority,Mumbai selected,Highest-priority valid warehouse was selected.
+ORD10002,4,Final EDD,pass,11 Jun,11 Jun,Current and shadow EDD stayed aligned.
+ORD10003,1,Order placed,pass,,10 Jun 11:40,Order entered the allocation pipeline.
+ORD10003,2,Cutoff evaluation,fail,14:30 cutoff,missed,Delhi selected after cutoff pushed order to standard lane.
+ORD10003,3,Final EDD,fail,12 Jun,13 Jun,Current EDD became worse than shadow.
+ORD10004,1,Order placed,pass,,10 Jun 13:05,Order qualified for same-day delivery.
+ORD10004,2,SDD check,pass,Bengaluru serviceable,SDD retained,Order stayed eligible for same-day promise.
+ORD10004,3,Final EDD,pass,11 Jun,10 Jun,Current EDD improved vs shadow.
+ORD10005,1,Order placed,pass,,10 Jun 15:45,Order entered the allocation pipeline.
+ORD10005,2,Warehouse priority,pass,Kolkata,Kolkata selected,Selected WH matches priority and serviceability.
+ORD10005,3,Final EDD,warn,14 Jun,14 Jun,EDD aligned but standard lane should be monitored.
+ORD10006,1,Order placed,pass,,10 Jun 18:20,Order entered the allocation pipeline.
+ORD10006,2,Pickup metadata,fail,pickup expected,missing,Selected WH has blank pickup time.
+ORD10006,3,Fallback evaluation,fail,Bengaluru better,Mumbai selected,A better NDD candidate appears to have been rejected incorrectly.
+ORD10006,4,Final EDD,fail,12 Jun,13 Jun,Current EDD became worse than shadow.

@@ -1,0 +1,12 @@
+order_id,issue_type,severity,owner,explanation
+ORD10001,MDM serviceability failed,High,EDD/MDM,"Mumbai had a better computed EDD but failed serviceability, forcing Bengaluru selection."
+ORD10001,Courier cutoff missed,High,Logistics,Selected warehouse used a later pickup time and pushed final EDD by one day.
+ORD10001,SO creation delay,Medium,Warehouse Ops,"SO was created 3h+ after allocation, creating additional execution risk."
+ORD10002,Monitor NDD order,Low,Ops,EDD aligned but NDD order should be monitored until RFD/pickup.
+ORD10003,Courier cutoff missed,High,Logistics,Delhi allocation appears to have happened after the relevant cutoff.
+ORD10003,V3 worse than shadow,High,EDD Logic,Current EDD is one day worse than shadow EDD.
+ORD10005,Standard lane exposure,Low,Ops,Order is aligned but sits in standard lane with longer customer promise.
+ORD10006,Pickup time missing,High,Data Quality,Selected warehouse candidate has blank pickup time.
+ORD10006,Better WH rejected,High,EDD Logic,Bengaluru appears to have better EDD but was rejected due to fallback/ranking issue.
+ORD10006,V3 worse than shadow,High,EDD Logic,Current EDD is one day worse than shadow EDD.
+ORD10006,Pending allocation,Medium,Warehouse Ops,Order remains pending after allocation attempt.

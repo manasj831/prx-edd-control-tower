@@ -1,0 +1,12 @@
+order_id,warehouse_name,selected,inventory_status,serviceability_status,courier,pickup_time,lane,computed_edd,rejection_reason
+ORD10001,Bengaluru,TRUE,Available,Serviceable,Delhivery,18:00,NDD,2026-06-12T00:00:00+05:30,
+ORD10001,Mumbai,FALSE,Available,MDM failed,Xpressbees,16:00,NDD,2026-06-11T00:00:00+05:30,MDM serviceability failed
+ORD10001,Delhi,FALSE,Partial,Serviceable,Ecom,15:30,Standard,2026-06-13T00:00:00+05:30,Inventory partial
+ORD10002,Mumbai,TRUE,Available,Serviceable,Delhivery,16:00,NDD,2026-06-11T00:00:00+05:30,
+ORD10002,Bengaluru,FALSE,Available,Serviceable,Delhivery,18:00,Standard,2026-06-12T00:00:00+05:30,Worse EDD
+ORD10003,Delhi,TRUE,Available,Serviceable,BlueDart,14:30,Standard,2026-06-13T00:00:00+05:30,
+ORD10003,Mumbai,FALSE,Available,Serviceable,Xpressbees,16:00,NDD,2026-06-12T00:00:00+05:30,Priority lower after cutoff
+ORD10004,Bengaluru,TRUE,Available,Serviceable,Inhouse,17:00,SDD,2026-06-10T00:00:00+05:30,
+ORD10005,Kolkata,TRUE,Available,Serviceable,Ecom,13:30,Standard,2026-06-14T00:00:00+05:30,
+ORD10006,Mumbai,TRUE,Available,Pickup missing,Delhivery,,Standard,2026-06-13T00:00:00+05:30,
+ORD10006,Bengaluru,FALSE,Available,Serviceable,Delhivery,18:00,NDD,2026-06-12T00:00:00+05:30,Ranking fallback incorrect
